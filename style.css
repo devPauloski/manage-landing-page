@@ -182,3 +182,9 @@ body {
   line-height: var(--text-body-line-height);
   -webkit-font-smoothing: antialiased;
 }
+
+.footer {
+  --color-bg-footer: var(--color-bg-dark);
+
+  background-color: var(--color-bg-footer);
+}

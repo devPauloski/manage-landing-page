@@ -1,0 +1,4 @@
+{
+  "css.enabledLanguages": ["html", "css", "scss"],
+  "css.styleSheets": ["src/**/*.css", "index.html"]
+}
