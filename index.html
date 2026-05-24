@@ -11,6 +11,7 @@
     />
     <title>Frontend Mentor | Manage landing page</title>
     <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
   </head>
   <body>
     <header class="header">
@@ -23,22 +24,24 @@
           <img class="logo__image" src="/assets/images/logo.svg" alt=""
         /></a>
         <nav class="header__nav nav" id="nav-menu" aria-label="Primary">
-          <ul class="nav_list">
-            <li class="nav_item"><a class="nav_link" href="/">Pricing</a></li>
-            <li class="nav_item"><a class="nav_link" href="/">Product</a></li>
-            <li class="nav_item"><a class="nav_link" href="/">About Us</a></li>
-            <li class="nav_item"><a class="nav_link" href="/">Careers</a></li>
-            <li class="nav_item"><a class="nav_link" href="/">Community</a></li>
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="/">Pricing</a></li>
+            <li class="nav__item"><a class="nav__link" href="/">Product</a></li>
+            <li class="nav__item"><a class="nav__link" href="/">About Us</a></li>
+            <li class="nav__item"><a class="nav__link" href="/">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="/">Community</a></li>
           </ul>
         </nav>
         <a class="header__cta button button--primary" href="/"> Get Started </a>
         <button
           class="header__nav-toggle"
+          id="nav-toggle"
           aria-expanded="false"
           aria-controls="nav-menu"
           aria-label="Toggle navigation"
           type="button"
         ></button>
+        <div class="overlay" id="overlay"></div>
       </div>
     </header>
     <main>
